@@ -1,11 +1,11 @@
 const mongoose = require('mongoose');
 
 const userSchema =  mongoose.Schema({
-    firstName: {
+    first_Name: {
         type: String,
         required: true
     },
-    lastName: {
+    last_Name: {
         type: String,
         required: true
     },
@@ -14,7 +14,7 @@ const userSchema =  mongoose.Schema({
         required: true,
         
     },
-    pssword: {
+    password: {
         type: String,
         required: true
 
@@ -25,4 +25,4 @@ const userSchema =  mongoose.Schema({
         default: false
     }
 });
-exports.User = mongoose.model('User', userSchema);
+module.exports = mongoose.model('User', userSchema);
